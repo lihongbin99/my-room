@@ -10,6 +10,7 @@
 2. 对清单里的新书，按下面「页数与高度」联网查后手工补进 booksData.js（重跑同步不会冲掉）。
 3. `node tools/upload-oss.mjs` 传新封面（运行时封面从 OSS 加载，只存本地看不到）。
 4. `git diff` 核对后提交。
+5. 推送到 GitHub 后，执行 `ssh lizeyin /root/update_room.sh` 构建并部署。见[部署文档](deploy.md)。
 
 ## 页数与高度的获取
 
