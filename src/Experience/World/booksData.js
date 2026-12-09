@@ -138,7 +138,9 @@ const BOOKS =
   { "title": "写作法宝", "author": "威廉·津瑟", "isbn": "9787300173634", "cover": "写作法宝.jpg", "date": "2026-10-13", "finished": true, "rating": 2, "pages": 306, "height": 260, "color": "#E8E878" },
   { "title": "局外人", "author": "阿尔贝·加缪", "isbn": "9787532761760", "cover": "局外人.jpg", "date": "2026-10-20", "finished": true, "rating": 5, "pages": 160, "height": 210, "color": "#B8B8B8" },
   { "title": "罪与罚", "author": "陀思妥耶夫斯基", "isbn": "9787532763702", "cover": "罪与罚.jpg", "date": "2026-10-22", "finished": true, "rating": 5, "pages": 617, "height": 208, "color": "#387878" },
-  { "title": "悲惨世界", "author": "雨果", "isbn": "9787020104345", "cover": "悲惨世界.jpg", "date": "2026-11-09", "finished": false, "rating": null, "pages": 1435, "height": 210, "color": "#984858" }
+  { "title": "悲惨世界", "author": "雨果", "isbn": "9787020104345", "cover": "悲惨世界.jpg", "date": "2026-11-09", "finished": true, "rating": 5, "pages": 1435, "height": 210, "color": "#984858" },
+  { "title": "动物农场", "author": "乔治·奥威尔", "isbn": "9787532778324", "cover": "动物农场.jpg", "date": "2026-12-07", "finished": true, "rating": 5, "pages": 128, "height": 208, "color": "#88D8E8" },
+  { "title": "系统之美", "author": "德内拉·梅多斯", "isbn": "9787572269585", "cover": "系统之美.jpg", "date": "2026-12-08", "finished": false, "rating": null, "pages": 282, "height": 230, "color": "#F8F8F8" }
 ];
 
 export default BOOKS
